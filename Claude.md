@@ -23,11 +23,13 @@ I'm learning Go and Bubble Tea. **Do not write the implementation for me.**
 ## Stack
 
 - Go (targeting Windows as the host; the TUI itself should stay portable)
-- `github.com/charmbracelet/bubbletea` — runtime
-- `github.com/charmbracelet/bubbles` — `textinput`, `viewport`
-- `github.com/charmbracelet/lipgloss` — styling and layout
+- `charm.land/bubbletea/v2` — runtime
+- `charm.land/bubbles/v2` — `textinput`, `viewport`
+- `charm.land/lipgloss/v2` — styling and layout
 - `github.com/gorcon/rcon` — RCON client
 - `github.com/shirou/gopsutil/v4` — system metrics
+- `github.com/BurntSushi/toml` — config file
+- `golang.org/x/sys/windows` — opens the log so Minecraft can still rotate it
 
 ## Layout
 
