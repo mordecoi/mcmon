@@ -1,0 +1,20 @@
+# Copy this file to config.toml and fill it in. config.toml is git-ignored.
+#
+# Use 'single quotes' for Windows paths. Inside "double quotes" a backslash
+# is an escape character.
+
+[rcon]
+address = 'localhost:25575'
+# rcon.password from server.properties.
+# The MCMON_RCON_PASSWORD environment variable takes priority over this.
+password = 'change-me'
+timeout = '5s'
+
+[log]
+path = 'C:\path\to\server\logs\latest.log'
+history = 200 # existing lines to show at startup
+poll_interval = '250ms'
+
+[metrics]
+interval = '2s'
+# disk = 'C:\' # default: the disk that holds the log
